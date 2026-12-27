@@ -12,6 +12,10 @@ Compare crypto payment cards by fees, cashback rates, and eligibility requiremen
 
 ---
 
+## Features at a Glance
+
+A static, interactive comparison table for major crypto payment cards bringing together: **side-by-side specs for 10 major cards** (EtherFi, Plasma, Bitget, Bybit, Crypto.com, RedotPay, Binance, OKX, Gate, Backpack), **detailed eligibility & regional/KYC requirement tags** (ID/passport, address, phone, IP restrictions), **smart filtering** by availability, cashback, yield, zero monthly fee, and virtual/physical card type, **6-section detail views** (eligibility, cashback, fees, perks, APY yield, top-up networks), and **responsive desktop table & mobile card layouts**.
+
 ## Built With & Credits
 
 - Built with Vite, React, and Tailwind CSS using publicly available documentation and community feedback.

@@ -1,16 +1,22 @@
-<p align="center"><b>中文</b> | <a href="README_EN.md">English</a></p>
+<div align="center">
 
-# U 卡对比百科 / Crypto Card Compare
+# U 卡对比百科
 
-[![GitHub Pages](https://img.shields.io/badge/部署-GitHub%20Pages-blue?logo=github)](https://91vrvd.github.io/ucards-compare/)
-[![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
-[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/91vrvd/ucards-compare/pulls)
+主流加密货币消费卡一站式对比工具，清晰查看返现、手续费、申请条件与地区限制。
 
-把常见加密货币消费卡放在一张表里，方便查看返现、手续费、申请条件和地区限制。卡片资料会变化，申请前请再核对发行方官网。
+**中文** | [English](README_EN.md)
 
-**English:** Compare crypto payment cards by cashback, fees, eligibility, KYC, and regional limits. Check the issuer's current terms before applying.
+[![License](https://img.shields.io/badge/License-MIT-green?style=flat-square)](LICENSE)
 
-📡 **在线访问**：[https://91vrvd.github.io/ucards-compare/](https://91vrvd.github.io/ucards-compare/)
+<p><a href="https://91vrvd.github.io/ucards-compare/"><b>在线访问</b></a></p>
+
+</div>
+
+---
+
+## 功能一览
+
+本工具将主流加密货币消费卡信息汇总在一张清晰交互表里，聚集了：**10 张主流 U 卡（EtherFi、Plasma、Bitget、Bybit、Crypto.com、RedotPay、Binance、OKX、Gate、Backpack）多维横向对比**、**中国大陆可用性三级标注（可直接用/有条件可用/不可用）及证件、海外地址、手机号与 IP 门槛明细**、**按大陆可用性与返现/余额生息/免月费/虚拟卡/实体卡多条件智能筛选**、**6 大信息区块完整卡片详情页（可用性、返现、手续费、福利、APY 生息、充值链网络）**，以及**桌面端表格与移动端卡片堆叠响应式布局**（资料可能随发行方调整，申请前请核对官网）。
 
 ---
 
