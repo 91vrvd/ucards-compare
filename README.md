@@ -1,3 +1,5 @@
+<p align="center"><b>中文</b> | <a href="README_EN.md">English</a></p>
+
 # U 卡对比百科 / Crypto Card Compare
 
 [![GitHub Pages](https://img.shields.io/badge/部署-GitHub%20Pages-blue?logo=github)](https://91vrvd.github.io/ucards-compare/)
